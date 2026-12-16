@@ -1,0 +1,10 @@
+# Pinned Python dependencies for trace export (eval/export_traces.py) and
+# publication figure generation (figures/generate_figures.py).
+# All statistical verification and evaluation drivers (eval/score.py,
+# eval/significance.py, eval/tois_revision_verify.py, eval/hybrid_escalation_eval.py,
+# eval/downstream_qa_v3.py, eval/longmemeval_transfer.py) use only the Python 3.11+ standard library.
+huggingface_hub>=0.25.0,<1.0.0
+pyarrow>=17.0.0,<20.0.0
+numpy>=1.26.0,<3.0.0
+matplotlib>=3.9.0,<4.0.0
+cairosvg>=2.7.0,<3.0.0

@@ -1,0 +1,90 @@
+{
+  "benchmark": {
+    "name": "huggingface/recall-eval",
+    "url": "https://huggingface.co/datasets/huggingface/recall-eval",
+    "license": "Apache-2.0 (with ODC-BY 1.0 for SWE-chat traces; MIT for external pi-web & thomasmustier traces)",
+    "total_questions": 676,
+    "languages": ["en", "zh", "pt"]
+  },
+  "subsets": [
+    {
+      "id": "funes-memory",
+      "language": "en",
+      "questions_file": "funes-memory/questions.jsonl",
+      "sessions_file": "funes-memory/sessions.jsonl",
+      "questions": 240,
+      "sessions": 139,
+      "messages": 38703,
+      "source_url": "https://huggingface.co/datasets/huggingface/funes-memory",
+      "harnesses": ["claude_code", "codex", "pi"]
+    },
+    {
+      "id": "sharegpt-en",
+      "language": "en",
+      "questions_file": "sharegpt/questions-en.jsonl",
+      "sessions_file": "sharegpt/sessions-en.jsonl",
+      "questions": 100,
+      "sessions": 2000,
+      "messages": 6738,
+      "source_url": "https://huggingface.co/datasets/shareAI/ShareGPT-Chinese-English-90k",
+      "harnesses": ["sharegpt"]
+    },
+    {
+      "id": "sharegpt-zh",
+      "language": "zh",
+      "questions_file": "sharegpt/questions-zh.jsonl",
+      "sessions_file": "sharegpt/sessions-zh.jsonl",
+      "questions": 100,
+      "sessions": 2000,
+      "messages": 6738,
+      "source_url": "https://huggingface.co/datasets/shareAI/ShareGPT-Chinese-English-90k",
+      "harnesses": ["sharegpt"]
+    },
+    {
+      "id": "swe-chat-zh",
+      "language": "zh",
+      "questions_file": "swe-chat/questions-zh.jsonl",
+      "sessions_file": "swe-chat/sessions-zh.jsonl",
+      "questions": 100,
+      "sessions": 635,
+      "messages": 104646,
+      "source_url": "https://huggingface.co/datasets/SALT-NLP/SWE-chat",
+      "extra_sources": ["https://huggingface.co/datasets/woxQAQ/pi-web"],
+      "harnesses": ["claude_code", "opencode", "cursor", "codex", "pi"]
+    },
+    {
+      "id": "swe-chat-pt",
+      "language": "pt",
+      "questions_file": "swe-chat/questions-pt.jsonl",
+      "sessions_file": "swe-chat/sessions-pt.jsonl",
+      "questions": 36,
+      "sessions": 153,
+      "messages": 39414,
+      "source_url": "https://huggingface.co/datasets/SALT-NLP/SWE-chat",
+      "harnesses": ["claude_code", "gemini_cli"]
+    },
+    {
+      "id": "thomasmustier-pi-sessions",
+      "language": "en",
+      "questions_file": "thomasmustier-pi-sessions/questions.jsonl",
+      "sessions_file": "thomasmustier-pi-sessions/sessions.jsonl",
+      "questions": 100,
+      "sessions": 715,
+      "messages": 161068,
+      "source_url": "https://huggingface.co/thomasmustier",
+      "harnesses": ["pi"]
+    }
+  ],
+  "reference_benchmarks": [
+    {
+      "name": "dacorvo/funes-recall-eval",
+      "url": "https://huggingface.co/datasets/dacorvo/funes-recall-eval",
+      "description": "Official funes v1.14.0 evaluation driver and reference scores across all 6 subsets."
+    },
+    {
+      "name": "SALT-NLP/SWE-chat",
+      "url": "https://arxiv.org/abs/2604.20779",
+      "description": "SWE-chat: Real-World AI Coding Sessions in the Wild (COLM 2026)."
+    }
+  ]
+}

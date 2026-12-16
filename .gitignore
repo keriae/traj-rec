@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+
+# Local scratch data & downloaded parquet caches
+data/recall-eval/
+tmp-eval/
+*.parquet
+*.funes.jsonl
+
+# Secrets & local overrides (NEVER commit credentials)
+.env
+.env.*
+auth.json

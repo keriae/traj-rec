@@ -1,0 +1,84 @@
+{
+  "by_subset": {
+    "funes-memory": {
+      "n": 240,
+      "found_hit_only": 158,
+      "same_sess_non_gold_before_gold": 67,
+      "user_echo_before_gold": 10,
+      "avg_rr_loss": 0.1681
+    },
+    "sharegpt-en": {
+      "n": 100,
+      "found_hit_only": 98,
+      "same_sess_non_gold_before_gold": 49,
+      "user_echo_before_gold": 46,
+      "avg_rr_loss": 0.2857
+    },
+    "sharegpt-zh": {
+      "n": 100,
+      "found_hit_only": 98,
+      "same_sess_non_gold_before_gold": 75,
+      "user_echo_before_gold": 72,
+      "avg_rr_loss": 0.4282
+    },
+    "swe-chat-zh": {
+      "n": 100,
+      "found_hit_only": 60,
+      "same_sess_non_gold_before_gold": 39,
+      "user_echo_before_gold": 25,
+      "avg_rr_loss": 0.2471
+    },
+    "swe-chat-pt": {
+      "n": 36,
+      "found_hit_only": 26,
+      "same_sess_non_gold_before_gold": 12,
+      "user_echo_before_gold": 6,
+      "avg_rr_loss": 0.1988
+    },
+    "thomasmustier-pi-sessions": {
+      "n": 100,
+      "found_hit_only": 68,
+      "same_sess_non_gold_before_gold": 37,
+      "user_echo_before_gold": 24,
+      "avg_rr_loss": 0.2153
+    }
+  },
+  "by_group": {
+    "agent: inv/verdict": {
+      "n": 321,
+      "found_hit_only": 220,
+      "echo_before_gold": 117,
+      "user_echo_before_gold": 60,
+      "prop1_rr_loss_sum": 69.92738095238093,
+      "avg_rr_loss": 0.2178,
+      "echo_rate": 0.3645,
+      "user_echo_rate": 0.1869
+    },
+    "agent: decision": {
+      "n": 155,
+      "found_hit_only": 92,
+      "echo_before_gold": 38,
+      "user_echo_before_gold": 5,
+      "prop1_rr_loss_sum": 23.821428571428573,
+      "avg_rr_loss": 0.1537,
+      "echo_rate": 0.2452,
+      "user_echo_rate": 0.0323
+    },
+    "sharegpt (chat)": {
+      "n": 200,
+      "found_hit_only": 196,
+      "echo_before_gold": 124,
+      "user_echo_before_gold": 118,
+      "prop1_rr_loss_sum": 71.38214285714284,
+      "avg_rr_loss": 0.3569,
+      "echo_rate": 0.62,
+      "user_echo_rate": 0.59
+    }
+  },
+  "total": {
+    "n": 676,
+    "echo_before_gold": 279,
+    "user_echo_before_gold": 183,
+    "avg_rr_loss": 0.2443
+  }
+}

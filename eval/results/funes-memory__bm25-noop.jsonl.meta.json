@@ -1,0 +1,15 @@
+{
+  "avg_rerank_ms": 0,
+  "avg_retrieve_ms": 3204.1625,
+  "avg_total_ms": 3204.2208333333333,
+  "elapsed_sec": 96.634863175,
+  "embedder": "noop",
+  "expander": "noop",
+  "frame_promo": true,
+  "max_candidates": 40,
+  "pool": 32,
+  "prose_boost": true,
+  "questions": 240,
+  "reranker": "noop",
+  "vector_enabled": false
+}

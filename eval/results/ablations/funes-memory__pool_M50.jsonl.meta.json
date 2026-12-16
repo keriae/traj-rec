@@ -1,0 +1,20 @@
+{
+  "adaptive": false,
+  "avg_rerank_ms": 5994.995833333333,
+  "avg_retrieve_ms": 2908.545833333333,
+  "avg_total_ms": 8904.179166666667,
+  "deep_model": "gpt-6.2-sol",
+  "elapsed_sec": 183.480659785,
+  "embedder": "qwen3-emb@512d",
+  "escalated_count": 0,
+  "escalation_rate": 0,
+  "expander": "noop",
+  "frame_promo": true,
+  "max_candidates": 50,
+  "pool": 32,
+  "prose_boost": true,
+  "query_vec_dim": 0,
+  "questions": 240,
+  "reranker": "listwise-llm(deepseek-v4.1-flash,disabled)",
+  "vector_enabled": true
+}

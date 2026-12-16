@@ -1,0 +1,434 @@
+[
+  {
+    "subset": "funes-memory",
+    "id": "q013",
+    "kind": "verdict",
+    "question": "How did the agent demo over huggingface/funes-memory go?",
+    "gold": {
+      "session_id": "0e535b7b-ce81-4f8b-894e-62a1ed07a09e",
+      "message": 114
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "**Decisive.** From a neutral cwd, with no \"use recall\" instruction, claude called recall **3 times** unprompted — and returned the *counterintuitive* finding it would otherwise get backwards:\n\n> *No — the funes project's past sessions concluded it does **not** help… the \"F4 semantic-expansion gate\"… the original result was oversold with no control…*\n\nThat's the demo I want: a question claude can't"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q018",
+    "kind": "verdict",
+    "question": "How fast is first-time indexing of Claude sessions on a Mac?",
+    "gold": {
+      "session_id": "79055e24-0af8-46cd-9b58-02f35fd08dd3",
+      "message": 64
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "You're right, and the measurement proves it. I was hand-waving. Here are real numbers on your Mac.\n\n**Measured throughput:** ~9.9k chars/sec end-to-end (from the `--limit 5` run: 3.72M chars in 371s; the marginal rate excluding model load is ~9.9k/s). This is a worst-case sample — the most-recent sessions are your big main ones.\n\n**Realistic onboarding cost, 30-day cohort (~393 sessions — the defa"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q024",
+    "kind": "verdict",
+    "question": "How long did embedding take on Claude's third automatic Stop-hook firing on July 4?",
+    "gold": {
+      "session_id": "b5cecf7e-fd8b-4f14-85df-1c35abf0cdac",
+      "message": 149
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Steady state confirmed — 12:53:59→12:54:19, **6 new chunks in 0.4s**, `index: ok`. This session's chunk count is climbing cleanly turn over turn: 277 → 284 → 290, each fire appending just its delta. Working exactly as designed. 👍"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q025",
+    "kind": "verdict",
+    "question": "What did the first automatic indexing by Claude's Stop hook pick up?",
+    "gold": {
+      "session_id": "b5cecf7e-fd8b-4f14-85df-1c35abf0cdac",
+      "message": 145
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "Confirmed working end-to-end. Two Stop fires logged since the cutover, both `index: ok`, lock cleaned up:\n\n- **12:46 (first fire, one-time catch-up):** 5 sessions / **717 chunks** — this session plus the subagent traces that had piled up (the workflow's `agent-*` transcripts: 84 + 43 + 196 + 117, and this session's 277). The workflow `journal.jsonl` was correctly skipped (\"no indexable content\").\n"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q050",
+    "kind": "decision",
+    "question": "On September 22, how did the owner want an existing agent integration refreshed?",
+    "gold": {
+      "session_id": "ef57c2b4-4a4c-470a-83e4-c25ac84cc871",
+      "message": 261
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "ok, on existing installs, I want a note somewhere the preferred way is always to funes remove then funes add"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q066",
+    "kind": "investigation",
+    "question": "When Hub writes were added to funes in June, what protected against two writers at once?",
+    "gold": {
+      "session_id": "3eff638e-e6c4-4225-bd57-c20ded9af143",
+      "message": 1215
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "**No.** Verified from primary source across all three layers:\n\n- **HF Hub protocol** — writes are the git-style commit API (`preupload` → NDJSON `commit` → LFS/XET). The *only* compare-and-swap is the repo-level **`parentCommit` SHA**; per-file entries carry no ETag, `If-Match`, or `If-None-Match`. There is no per-object conditional create.\n- **OpenDAL 0.56 HF service** — it *does* support write ("
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q071",
+    "kind": "decision",
+    "question": "Besides faithfulness, provenance and privacy, what reason was given for funes not summarizing sessions into facts?",
+    "gold": {
+      "session_id": "3eff638e-e6c4-4225-bd57-c20ded9af143",
+      "message": 1053
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "One thing that also drives my intuition towards NOT synthetizing the memoreis is that i trust future models to be a lot better at doing it, possibly crossing references also"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q076",
+    "kind": "verdict",
+    "question": "Can the agent behind funes ask still run tools?",
+    "gold": {
+      "session_id": "02f1c668-964e-4920-88f6-d41e6371488d",
+      "message": 115
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "Confirmed empirically: under those flags the child attempted exactly one `tool_use`, and it came back `is_error:true` with permission text — attempted, blocked.\n\nYour follow-up is the sharper point though: it doesn't know funes, unless the cwd tells it. Checking that while I set up the new query."
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q085",
+    "kind": "decision",
+    "question": "What concern came up when integrations became setup scripts under ~/.funes/agents?",
+    "gold": {
+      "session_id": "300bf97d-0991-4428-913e-3e4c7043b167",
+      "message": 410
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "unless I miss something, this is a very nice backdoor you introduced here, allowing a rogue user to bypass the offiical integration script and have his installed instead, if it manages to put them on the user disk. What mitigations do we have ? Also, when fetching/using, we should ask a trust confirmation"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q092",
+    "kind": "decision",
+    "question": "How should funes handle sub-agent sessions once agents are no longer known by name?",
+    "gold": {
+      "session_id": "dcd18946-731f-467d-997f-572852df1233",
+      "message": 192
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "this is purely a claude thing, so they shiuld be no specifics about subagents into funes"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q101",
+    "kind": "decision",
+    "question": "What was the view on the docs written for the budgeted indexing step of PR #196?",
+    "gold": {
+      "session_id": "01a0e718-b78d-7020-8493-5f34725518d6",
+      "message": 13
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "codex"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "about that lasty commit. I feel we're writing too many details in the docs, leading to a lot of changes down the line every time the code changes"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q113",
+    "kind": "verdict",
+    "question": "What did the PR #176 review of the integration bundles find about the Claude Stop hook?",
+    "gold": {
+      "session_id": "agent-a0aef6a5b33a1fe4b",
+      "message": 132
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "{\"message\":\"# Review of `integrations/` + CI/release workflows (branch agent_registry vs f120a74)\\n\\nMethod: read all four bundles end to end (setup, converters, hook scripts, pi `index.ts`, hermes `__init__.py`, all `test/`), the funes side they feed (`src/traces/funes_jsonl.rs` validation, `src/traces/spool.rs`, the drain/refused paths in `src/commands/index.rs`, `src/agents/registry.rs`), both "
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q125",
+    "kind": "verdict",
+    "question": "In the Codex review of PR #221, what did the throwaway test show?",
+    "gold": {
+      "session_id": "01a117c1-fb8a-7282-8ee8-76e8f0a27f63",
+      "message": 45
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "codex"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "I found two issues: a first `add` while offline can permanently choose a different model from the bound remote, and `push` checks the remote’s model before reopening it for append. A temporary test confirmed that Lance accepts mismatched model metadata, so the push race can mix vectors. I removed the test probe."
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q140",
+    "kind": "investigation",
+    "question": "What made funes's release binary so large on Linux in early July 2026?",
+    "gold": {
+      "session_id": "3559be92-3366-4407-b29f-8a2582823146",
+      "message": 59
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Important correction to the framing: **the binary is already 274 MB today, on the CPU build.** GPU/CUDA is not what makes it huge — and won't make the *executable* meaningfully bigger, because the CUDA kernels live in a separate sidecar `.so`, not in the binary. So this size problem exists right now, independent of the GPU decision.\n\nWhat I just measured about the current binary:\n\n- It's **not str"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q145",
+    "kind": "investigation",
+    "question": "Once agent converters replaced funes's built-in parsers, what did a first funes add bound to a Hub memory index on a new machine?",
+    "gold": {
+      "session_id": "67013480-25ae-4860-bf1f-591c6b3c4857",
+      "message": 1433
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "Nothing. Zero chunks, on a fresh machine.\n\nThe three steps, in the order they run:\n\n1. [`ensure_local_index`](src/main.rs#L781) — local memory missing, so it looks for the spool through `known_harness_roots()`. `$FUNES_HOME/spool/claude` does not exist yet, so the lookup returns `None`, it prints *\"no claude sessions found yet — the hooks are installed; run `funes index` once you've used it\"*, and"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q152",
+    "kind": "verdict",
+    "question": "In the PR #176 review of the integration bundles, what was wrong with the catch-up sweep in the pi extension?",
+    "gold": {
+      "session_id": "agent-a0aef6a5b33a1fe4b",
+      "message": 132
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "{\"message\":\"# Review of `integrations/` + CI/release workflows (branch agent_registry vs f120a74)\\n\\nMethod: read all four bundles end to end (setup, converters, hook scripts, pi `index.ts`, hermes `__init__.py`, all `test/`), the funes side they feed (`src/traces/funes_jsonl.rs` validation, `src/traces/spool.rs`, the drain/refused paths in `src/commands/index.rs`, `src/agents/registry.rs`), both "
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q167",
+    "kind": "decision",
+    "question": "In the shallow-index work, how should funes treat a failed full-text index build?",
+    "gold": {
+      "session_id": "39e85166-d113-4cd6-8c3e-d95217b4e204",
+      "message": 36
+    },
+    "meta": {
+      "role": "tool",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Your questions have been answered: \"Redaction in the shallow rung — the scanner costs ~0.9 s/unit to spawn, so a 699-unit shallow pass is ~10 min of spawn time alone. How should B3 handle it?\"=\"Batch for the sweep (Recommended)\", \"B4/B6 — when should a failed FTS index build fail the run?\"=\"Always fatal (Recommended)\", \"B is nine steps across the write path, push, recall, status and docs. How much"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q194",
+    "kind": "investigation",
+    "question": "Why did funes index fail on the Hermes database on a Mac in July 2026?",
+    "gold": {
+      "session_id": "0e535b7b-ce81-4f8b-894e-62a1ed07a09e",
+      "message": 434
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Confirmed, and your read is right — this isn't a migration. Hermes `state.db` is at **schema_version 11**, and it has **no `cwd` column anywhere** (not on `sessions`, not on `messages`, nothing dir/path/work-like). funes's hermes parser hard-codes `s.cwd` in two places ([hermes_traces.rs:45](src/hermes_traces.rs#L45) and [:62](src/hermes_traces.rs#L62)), and `COALESCE(s.cwd,'')` tolerates a NULL *"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q213",
+    "kind": "decision",
+    "question": "What was decided about guarding funes push against two different machines racing on the same memory?",
+    "gold": {
+      "session_id": "98d5ea58-667e-4ee5-bbbf-4485d7bb20a1",
+      "message": 371
+    },
+    "meta": {
+      "role": "user",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "drop the second commit. Way too much code, and an hooribily long commit message for something that's not needed"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q216",
+    "kind": "investigation",
+    "question": "What did Copilot's review comments on PR #90 amount to?",
+    "gold": {
+      "session_id": "01ef23c3-2592-4765-94bf-c18854d80814",
+      "message": 316
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": false,
+    "gold_preview": "Copilot's 7 comments collapse to 4 distinct findings. My assessment, ranked:\n\n**1. Stale docs claim — valid, should fix (and it's a miss of mine).** [automation.md:25-26](docs/automation.md#L25-L26) still says \"The hooks never trigger a first index; `funes add` does\" (and the section intro calls the first index something \"the hooks are forbidden to do unattended\"). Since the guard drop, that's fal"
+  },
+  {
+    "subset": "funes-memory",
+    "id": "q238",
+    "kind": "investigation",
+    "question": "What did the first look at the rerank-triage results in the handoff-vs-recall benchmark find about arm A's two runs?",
+    "gold": {
+      "session_id": "0f36f623-d8c7-4b38-ad60-3aaf3422cb91",
+      "message": 52
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Here's what I found.\n\n## `rerank-triage` — a recommendation-shape experiment, arm-A pilot only\n\nTriage 6 avenues (R1–R6) for speeding up the cross-encoder rerank on Apple silicon, plus a `CAUSE` item; graded deterministically against a hidden key (7 items), same shape as `recall-features`. Origin is the Mac perf/reranker cluster.\n\n**Base commit is right.** Both grades say `funes v0.12.0+dev` → `0e"
+  },
+  {
+    "subset": "swe-chat-pt",
+    "id": "p014",
+    "kind": "verdict",
+    "question": "No HTML do ensaio da PNAD, o que o teste e2e com Playwright mostrou de errado na página?",
+    "gold": {
+      "session_id": "bc8dcc3f-9bfa-4459-91a0-914273824f81",
+      "message": 539
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "",
+      "harness": "claude_code"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "Agora vejo os 3 problemas principais: **TOC sobrepõe**, **charts muito largos**, e **vários gráficos com axis-type errado**. Vou fazer os 3 fixes maiores num só edit — CSS/layout + heatmap/cross/macro com axis category + footer/masthead per user:"
+  },
+  {
+    "subset": "thomasmustier-pi-sessions",
+    "id": "t051",
+    "kind": "verdict",
+    "question": "What did the first baseline test:models run show before the RTC eval bridge work in pi-for-excel?",
+    "gold": {
+      "session_id": "019f578d-f677-774e-aa4d-9c43fc741ca4",
+      "message": 89
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "-Users-tmnexcade-projects-pi-for-excel-.worktrees-rtc-eval-bridge-controls-20260712",
+      "harness": "pi"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "The `test:models` baseline is failing because the installed 0.80.3 dependencies don't have the default model (gpt-5.6 / n-n) in the registry, causing `pickDefaultModel` to return undefined and then `resolveRuntimeModelSwap` tries to read `.provider` on that undefined value. This confirms the node_modules is out of sync with the branch's requirement for 0.80.6, so I need to update the dependencies."
+  },
+  {
+    "subset": "thomasmustier-pi-sessions",
+    "id": "t086",
+    "kind": "investigation",
+    "question": "What was advised about refactoring the handlers array of the tab-status extension in pi-extensions?",
+    "gold": {
+      "session_id": "f495208a-53b5-47fb-b5d7-fdaee5343496",
+      "message": 103
+    },
+    "meta": {
+      "role": "assistant",
+      "repo": "",
+      "workdir": "-Users-thomasmustier-pi-extensions",
+      "harness": "pi"
+    },
+    "same_session_in_top8": true,
+    "gold_preview": "The user is asking for my recommendation. Let me think about this:\n\nPros of refactoring:\n- Better type safety\n- TypeScript catches errors\n- Cleaner, more idiomatic\n\nCons of refactoring:\n- More verbose\n- The current code works fine\n- It's a style preference\n\nThe current code works. The types are documented via the event type annotations even if they're not enforced. The cast is localized to one pla"
+  }
+]

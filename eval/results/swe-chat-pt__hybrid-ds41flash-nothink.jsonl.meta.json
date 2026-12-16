@@ -1,0 +1,15 @@
+{
+  "avg_rerank_ms": 7190,
+  "avg_retrieve_ms": 2728.9166666666665,
+  "avg_total_ms": 9919.472222222223,
+  "elapsed_sec": 34.363433657,
+  "embedder": "qwen3-emb@512d",
+  "expander": "noop",
+  "frame_promo": true,
+  "max_candidates": 40,
+  "pool": 32,
+  "prose_boost": true,
+  "questions": 36,
+  "reranker": "listwise-llm(deepseek-v4.1-flash,disabled)",
+  "vector_enabled": true
+}

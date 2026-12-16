@@ -1,0 +1,25 @@
+version: "2"
+
+run:
+  timeout: 5m
+
+linters:
+  enable:
+    - errcheck
+    - govet
+    - ineffassign
+    - staticcheck
+    - unused
+    - misspell
+    - revive
+    - gosec
+  settings:
+    gosec:
+      excludes:
+        - G401 # SHA-1 used strictly for deterministic non-cryptographic ChunkID compatibility with funes
+        - G505 # crypto/sha1 import for deterministic ChunkID
+        - G201 # Parameterized SQL with internal table aliases only
+    revive:
+      rules:
+        - name: exported
+          disabled: false

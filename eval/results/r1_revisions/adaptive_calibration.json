@@ -1,0 +1,98 @@
+{
+  "n": 676,
+  "escalated": 19,
+  "escalation_rate": 0.0281,
+  "paired_fast_mrr": 0.8833,
+  "paired_adap_mrr": 0.8919,
+  "paired_delta_mrr": 0.0086,
+  "p_fast_vs_adap": 0.040896,
+  "paired_fast_f8": 0.9379,
+  "paired_adap_f8": 0.9438,
+  "cm_rank1_error": {
+    "tp": 15,
+    "fp": 4,
+    "fn": 89,
+    "tn": 568,
+    "precision": 0.7895,
+    "recall": 0.1442,
+    "f1": 0.2439
+  },
+  "cm_miss8": {
+    "tp": 11,
+    "fp": 8,
+    "fn": 31,
+    "tn": 626,
+    "precision": 0.5789,
+    "recall": 0.2619,
+    "f1": 0.3607
+  },
+  "escalation_outcomes": {
+    "helped_rr": 8,
+    "hurt_rr": 1,
+    "unchanged_rr": 10,
+    "miss_to_hit": 5,
+    "hit_to_miss": 1
+  },
+  "matched_budget_qpp": {
+    "k": 19,
+    "rate": 0.0281,
+    "random_mrr": 0.8851,
+    "random_f8": 0.9386,
+    "s1_margin_mrr": 0.8877,
+    "s1_margin_f8": 0.9423,
+    "s1_entropy_mrr": 0.8862,
+    "s1_entropy_f8": 0.9379,
+    "oracle_mrr": 0.9109,
+    "oracle_f8": 0.963
+  },
+  "budget_sweep_qpp": [
+    {
+      "k": 34,
+      "rate": 0.0503,
+      "random_mrr": 0.8866,
+      "random_f8": 0.9392,
+      "s1_margin_mrr": 0.8894,
+      "s1_margin_f8": 0.9423,
+      "s1_entropy_mrr": 0.8892,
+      "s1_entropy_f8": 0.9379,
+      "oracle_mrr": 0.9266,
+      "oracle_f8": 0.963
+    },
+    {
+      "k": 68,
+      "rate": 0.1006,
+      "random_mrr": 0.8899,
+      "random_f8": 0.9404,
+      "s1_margin_mrr": 0.8957,
+      "s1_margin_f8": 0.9423,
+      "s1_entropy_mrr": 0.8942,
+      "s1_entropy_f8": 0.9408,
+      "oracle_mrr": 0.953,
+      "oracle_f8": 0.9645
+    },
+    {
+      "k": 101,
+      "rate": 0.1494,
+      "random_mrr": 0.893,
+      "random_f8": 0.9416,
+      "s1_margin_mrr": 0.8974,
+      "s1_margin_f8": 0.9423,
+      "s1_entropy_mrr": 0.8965,
+      "s1_entropy_f8": 0.9408,
+      "oracle_mrr": 0.9551,
+      "oracle_f8": 0.966
+    },
+    {
+      "k": 135,
+      "rate": 0.1997,
+      "random_mrr": 0.8963,
+      "random_f8": 0.9429,
+      "s1_margin_mrr": 0.9023,
+      "s1_margin_f8": 0.9453,
+      "s1_entropy_mrr": 0.8999,
+      "s1_entropy_f8": 0.9408,
+      "oracle_mrr": 0.9551,
+      "oracle_f8": 0.966
+    }
+  ]
+}

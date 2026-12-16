@@ -1,0 +1,184 @@
+{
+  "in_context_vs_truncation_decomp": {
+    "deepseek-v4.1-flash": {
+      "hit@1": {
+        "n": 436,
+        "strict_2_of_2": 397,
+        "strict_acc": 0.9106,
+        "norm_score": 0.9381
+      },
+      "rank2_8_all": {
+        "n": 123,
+        "strict_2_of_2": 90,
+        "strict_acc": 0.7317,
+        "norm_score": 0.7967
+      },
+      "rank2_8_in_ctx": {
+        "n": 115,
+        "strict_2_of_2": 89,
+        "strict_acc": 0.7739,
+        "norm_score": 0.8391
+      },
+      "rank2_8_truncated": {
+        "n": 8,
+        "strict_2_of_2": 1,
+        "strict_acc": 0.125,
+        "norm_score": 0.1875
+      },
+      "miss@8": {
+        "n": 41,
+        "strict_2_of_2": 11,
+        "strict_acc": 0.2683,
+        "norm_score": 0.3537
+      }
+    },
+    "gpt-6.1-sol": {
+      "hit@1": {
+        "n": 436,
+        "strict_2_of_2": 413,
+        "strict_acc": 0.9472,
+        "norm_score": 0.9667
+      },
+      "rank2_8_all": {
+        "n": 123,
+        "strict_2_of_2": 101,
+        "strict_acc": 0.8211,
+        "norm_score": 0.8537
+      },
+      "rank2_8_in_ctx": {
+        "n": 115,
+        "strict_2_of_2": 99,
+        "strict_acc": 0.8609,
+        "norm_score": 0.8913
+      },
+      "rank2_8_truncated": {
+        "n": 8,
+        "strict_2_of_2": 2,
+        "strict_acc": 0.25,
+        "norm_score": 0.3125
+      },
+      "miss@8": {
+        "n": 41,
+        "strict_2_of_2": 12,
+        "strict_acc": 0.2927,
+        "norm_score": 0.4756
+      }
+    }
+  },
+  "within_question_paired_rank": {
+    "deepseek-v4.1-flash": {
+      "in_ctx_n_questions": 67,
+      "in_ctx_hit1": 0.8644,
+      "in_ctx_rank2_8": 0.8321,
+      "in_ctx_diff_pp": -3.23,
+      "in_ctx_p": 0.40566,
+      "all_r28_n_questions": 69,
+      "all_r28_hit1": 0.8684,
+      "all_r28_rank2_8": 0.8031,
+      "all_r28_diff_pp": -6.52,
+      "all_r28_p": 0.13239
+    },
+    "gpt-6.1-sol": {
+      "in_ctx_n_questions": 67,
+      "in_ctx_hit1": 0.9254,
+      "in_ctx_rank2_8": 0.898,
+      "in_ctx_diff_pp": -2.74,
+      "in_ctx_p": 0.45235,
+      "all_r28_n_questions": 69,
+      "all_r28_hit1": 0.9275,
+      "all_r28_rank2_8": 0.8599,
+      "all_r28_diff_pp": -6.76,
+      "all_r28_p": 0.09949
+    }
+  },
+  "causal_hit1_hit5_permutation": {
+    "deepseek-v4.1-flash": {
+      "n": 103,
+      "hit1_strict": 0.9417,
+      "hit5_strict": 0.9612,
+      "diff_strict_pp": 1.94,
+      "p_strict": 0.72973,
+      "hit1_norm": 0.9563,
+      "hit5_norm": 0.9709,
+      "diff_norm_pp": 1.46,
+      "p_norm": 0.64284
+    },
+    "gpt-6.1-sol": {
+      "n": 103,
+      "hit1_strict": 0.9612,
+      "hit5_strict": 0.9806,
+      "diff_strict_pp": 1.94,
+      "p_strict": 0.50645,
+      "hit1_norm": 0.9757,
+      "hit5_norm": 0.9854,
+      "diff_norm_pp": 0.97,
+      "p_norm": 0.50645
+    }
+  },
+  "extra_headline_retrievers": {
+    "traj_qwen3_asym_pre": {
+      "deepseek-v4.1-flash": {
+        "n": 120,
+        "strict_2_of_2": 93,
+        "strict_acc": 0.775,
+        "norm_score": 0.8375,
+        "avg_ctx_chars": 8106.6,
+        "p_raw_vs_funes": 0.21218
+      },
+      "gpt-6.1-sol": {
+        "n": 120,
+        "strict_2_of_2": 102,
+        "strict_acc": 0.85,
+        "norm_score": 0.8833,
+        "avg_ctx_chars": 8106.6,
+        "p_raw_vs_funes": 0.14279
+      }
+    },
+    "traj_live_graded_tau82_pre": {
+      "deepseek-v4.1-flash": {
+        "n": 120,
+        "strict_2_of_2": 107,
+        "strict_acc": 0.8917,
+        "norm_score": 0.9167,
+        "avg_ctx_chars": 6988.7,
+        "p_raw_vs_funes": 0.0002
+      },
+      "gpt-6.1-sol": {
+        "n": 120,
+        "strict_2_of_2": 111,
+        "strict_acc": 0.925,
+        "norm_score": 0.9458,
+        "avg_ctx_chars": 6988.7,
+        "p_raw_vs_funes": 0.0001
+      }
+    }
+  },
+  "fourth_family_judge_audit": {
+    "audit_judge": "grok-4.6",
+    "stratified_20_10_30": {
+      "n": 60,
+      "primary_score_dist": {
+        "0": 20,
+        "1": 10,
+        "2": 30
+      },
+      "exact_3way_agreement": 0.9,
+      "binary_strict_agreement": 0.9333,
+      "binary_cohen_kappa": 0.8667,
+      "binary_gwet_ac1": 0.8667
+    },
+    "unstratified_random": {
+      "n": 60,
+      "primary_score_dist": {
+        "0": 6,
+        "1": 5,
+        "2": 49
+      },
+      "exact_3way_agreement": 0.9167,
+      "binary_strict_agreement": 0.9333,
+      "binary_cohen_kappa": 0.7605,
+      "binary_gwet_ac1": 0.9077
+    }
+  },
+  "verbatim_v3_prompt_parity": true
+}

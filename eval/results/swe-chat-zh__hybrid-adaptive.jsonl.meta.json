@@ -1,0 +1,20 @@
+{
+  "adaptive": true,
+  "avg_rerank_ms": 5039.48,
+  "avg_retrieve_ms": 4945.55,
+  "avg_total_ms": 10037.53,
+  "deep_model": "gpt-6.2-sol",
+  "elapsed_sec": 91.883073842,
+  "embedder": "qwen3-emb@512d",
+  "escalated_count": 2,
+  "escalation_rate": 0.02,
+  "expander": "noop",
+  "frame_promo": true,
+  "max_candidates": 40,
+  "pool": 32,
+  "prose_boost": true,
+  "query_vec_dim": 0,
+  "questions": 100,
+  "reranker": "listwise-llm(deepseek-v4.1-flash,disabled)",
+  "vector_enabled": true
+}

@@ -1,0 +1,1034 @@
+{
+  "bm25-noop": {
+    "funes-memory": {
+      "full": {
+        "hit1": 70,
+        "hit5": 136,
+        "found8": 158,
+        "mrr": 0.4056,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 57,
+        "hit5": 107,
+        "found8": 131,
+        "mrr": 0.3292,
+        "n": 240
+      },
+      "p50_k": 12.99,
+      "avg_retrieve_ms": 3204.2,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 96.6
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 69,
+        "hit5": 95,
+        "found8": 98,
+        "mrr": 0.7908,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 28,
+        "hit5": 82,
+        "found8": 90,
+        "mrr": 0.4707,
+        "n": 100
+      },
+      "p50_k": 9.65,
+      "avg_retrieve_ms": 611.6,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 7.8
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 64,
+        "hit5": 94,
+        "found8": 98,
+        "mrr": 0.7778,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 17,
+        "hit5": 86,
+        "found8": 90,
+        "mrr": 0.4265,
+        "n": 100
+      },
+      "p50_k": 10.36,
+      "avg_retrieve_ms": 358.9,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 4.5
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 50,
+        "hit5": 80,
+        "found8": 87,
+        "mrr": 0.618,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 25,
+        "hit5": 64,
+        "found8": 80,
+        "mrr": 0.4247,
+        "n": 100
+      },
+      "p50_k": 11.75,
+      "avg_retrieve_ms": 4075.1,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 51.8
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 13,
+        "hit5": 24,
+        "found8": 28,
+        "mrr": 0.4662,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 9,
+        "hit5": 22,
+        "found8": 25,
+        "mrr": 0.3688,
+        "n": 36
+      },
+      "p50_k": 15.13,
+      "avg_retrieve_ms": 2466.0,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 11.5
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 55,
+        "hit5": 77,
+        "found8": 85,
+        "mrr": 0.6421,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 39,
+        "hit5": 67,
+        "found8": 76,
+        "mrr": 0.5171,
+        "n": 100
+      },
+      "p50_k": 12.04,
+      "avg_retrieve_ms": 16951.7,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 213.9
+    },
+    "_macro": {
+      "hit1_pct": 50.5,
+      "found8_pct": 85.3,
+      "mrr": 0.617,
+      "p50_k": 12.0,
+      "avg_rerank_ms": 0
+    }
+  },
+  "bm25-echo-debias": {
+    "funes-memory": {
+      "full": {
+        "hit1": 70,
+        "hit5": 136,
+        "found8": 158,
+        "mrr": 0.4056,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 57,
+        "hit5": 107,
+        "found8": 131,
+        "mrr": 0.3292,
+        "n": 240
+      },
+      "p50_k": 12.88,
+      "avg_retrieve_ms": 3263.4,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 98.3
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 69,
+        "hit5": 95,
+        "found8": 98,
+        "mrr": 0.7908,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 43,
+        "hit5": 82,
+        "found8": 90,
+        "mrr": 0.5482,
+        "n": 100
+      },
+      "p50_k": 9.28,
+      "avg_retrieve_ms": 600.1,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 7.6
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 64,
+        "hit5": 94,
+        "found8": 98,
+        "mrr": 0.7778,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 32,
+        "hit5": 86,
+        "found8": 90,
+        "mrr": 0.5031,
+        "n": 100
+      },
+      "p50_k": 10.2,
+      "avg_retrieve_ms": 354.2,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 4.5
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 50,
+        "hit5": 80,
+        "found8": 87,
+        "mrr": 0.618,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 28,
+        "hit5": 64,
+        "found8": 80,
+        "mrr": 0.4399,
+        "n": 100
+      },
+      "p50_k": 11.75,
+      "avg_retrieve_ms": 3869.8,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 48.8
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 13,
+        "hit5": 24,
+        "found8": 28,
+        "mrr": 0.4662,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 9,
+        "hit5": 22,
+        "found8": 25,
+        "mrr": 0.3688,
+        "n": 36
+      },
+      "p50_k": 15.13,
+      "avg_retrieve_ms": 2460.2,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 11.4
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 55,
+        "hit5": 77,
+        "found8": 85,
+        "mrr": 0.6421,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 40,
+        "hit5": 67,
+        "found8": 76,
+        "mrr": 0.5221,
+        "n": 100
+      },
+      "p50_k": 12.04,
+      "avg_retrieve_ms": 15836.6,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 200.0
+    },
+    "_macro": {
+      "hit1_pct": 50.5,
+      "found8_pct": 85.3,
+      "mrr": 0.617,
+      "p50_k": 11.9,
+      "avg_rerank_ms": 0
+    }
+  },
+  "hybrid-noop": {
+    "funes-memory": {
+      "full": {
+        "hit1": 76,
+        "hit5": 155,
+        "found8": 177,
+        "mrr": 0.4502,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 60,
+        "hit5": 131,
+        "found8": 153,
+        "mrr": 0.3731,
+        "n": 240
+      },
+      "p50_k": 12.76,
+      "avg_retrieve_ms": 5285.9,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 159.2
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 71,
+        "hit5": 98,
+        "found8": 100,
+        "mrr": 0.8273,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 23,
+        "hit5": 86,
+        "found8": 95,
+        "mrr": 0.4658,
+        "n": 100
+      },
+      "p50_k": 10.16,
+      "avg_retrieve_ms": 1997.4,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 25.2
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 63,
+        "hit5": 96,
+        "found8": 99,
+        "mrr": 0.7775,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 19,
+        "hit5": 83,
+        "found8": 93,
+        "mrr": 0.4282,
+        "n": 100
+      },
+      "p50_k": 10.52,
+      "avg_retrieve_ms": 633.8,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 8.2
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 59,
+        "hit5": 86,
+        "found8": 93,
+        "mrr": 0.7049,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 34,
+        "hit5": 77,
+        "found8": 85,
+        "mrr": 0.5158,
+        "n": 100
+      },
+      "p50_k": 11.44,
+      "avg_retrieve_ms": 5950.2,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 75.2
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 27,
+        "hit5": 34,
+        "found8": 35,
+        "mrr": 0.8213,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 19,
+        "hit5": 32,
+        "found8": 34,
+        "mrr": 0.6634,
+        "n": 36
+      },
+      "p50_k": 12.92,
+      "avg_retrieve_ms": 2966.6,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 13.9
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 55,
+        "hit5": 81,
+        "found8": 86,
+        "mrr": 0.6601,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 39,
+        "hit5": 71,
+        "found8": 80,
+        "mrr": 0.528,
+        "n": 100
+      },
+      "p50_k": 11.74,
+      "avg_retrieve_ms": 20004.9,
+      "avg_rerank_ms": 0,
+      "elapsed_sec": 252.5
+    },
+    "_macro": {
+      "hit1_pct": 59.1,
+      "found8_pct": 91.5,
+      "mrr": 0.707,
+      "p50_k": 11.6,
+      "avg_rerank_ms": 0
+    }
+  },
+  "hybrid-qwen3-rerank": {
+    "funes-memory": {
+      "full": {
+        "hit1": 134,
+        "hit5": 195,
+        "found8": 199,
+        "mrr": 0.6626,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 92,
+        "hit5": 173,
+        "found8": 184,
+        "mrr": 0.5198,
+        "n": 240
+      },
+      "p50_k": 14.61,
+      "avg_retrieve_ms": 4685.2,
+      "avg_rerank_ms": 5957.4,
+      "elapsed_sec": 258.2
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 79,
+        "hit5": 98,
+        "found8": 99,
+        "mrr": 0.8714,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 49,
+        "hit5": 94,
+        "found8": 98,
+        "mrr": 0.6956,
+        "n": 100
+      },
+      "p50_k": 9.81,
+      "avg_retrieve_ms": 4190.2,
+      "avg_rerank_ms": 7981.4,
+      "elapsed_sec": 124.6
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 93,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.96,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 48,
+        "hit5": 98,
+        "found8": 99,
+        "mrr": 0.7025,
+        "n": 100
+      },
+      "p50_k": 9.83,
+      "avg_retrieve_ms": 6058.5,
+      "avg_rerank_ms": 5146.5,
+      "elapsed_sec": 118.1
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 80,
+        "hit5": 97,
+        "found8": 99,
+        "mrr": 0.8683,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 56,
+        "hit5": 84,
+        "found8": 91,
+        "mrr": 0.679,
+        "n": 100
+      },
+      "p50_k": 9.43,
+      "avg_retrieve_ms": 2873.2,
+      "avg_rerank_ms": 4533.9,
+      "elapsed_sec": 78.3
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 31,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9074,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 20,
+        "hit5": 34,
+        "found8": 34,
+        "mrr": 0.7046,
+        "n": 36
+      },
+      "p50_k": 12.9,
+      "avg_retrieve_ms": 2082.5,
+      "avg_rerank_ms": 5081.2,
+      "elapsed_sec": 29.0
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 72,
+        "hit5": 93,
+        "found8": 94,
+        "mrr": 0.8104,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 50,
+        "hit5": 84,
+        "found8": 88,
+        "mrr": 0.6378,
+        "n": 100
+      },
+      "p50_k": 11.1,
+      "avg_retrieve_ms": 22151.9,
+      "avg_rerank_ms": 3163.1,
+      "elapsed_sec": 257.6
+    },
+    "_macro": {
+      "hit1_pct": 77.7,
+      "found8_pct": 95.4,
+      "mrr": 0.847,
+      "p50_k": 11.3,
+      "avg_rerank_ms": 5311.0
+    }
+  },
+  "hybrid-ds41flash-nothink": {
+    "funes-memory": {
+      "full": {
+        "hit1": 170,
+        "hit5": 204,
+        "found8": 207,
+        "mrr": 0.7688,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 144,
+        "hit5": 197,
+        "found8": 199,
+        "mrr": 0.6907,
+        "n": 240
+      },
+      "p50_k": 12.29,
+      "avg_retrieve_ms": 1881.3,
+      "avg_rerank_ms": 5531.1,
+      "elapsed_sec": 155.0
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 98,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.9853,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 95,
+        "hit5": 99,
+        "found8": 100,
+        "mrr": 0.964,
+        "n": 100
+      },
+      "p50_k": 7.97,
+      "avg_retrieve_ms": 2475.4,
+      "avg_rerank_ms": 4200.0,
+      "elapsed_sec": 56.9
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 99,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.995,
+        "n": 100
+      },
+      "p50_k": 8.6,
+      "avg_retrieve_ms": 6352.7,
+      "avg_rerank_ms": 5937.5,
+      "elapsed_sec": 103.6
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 95,
+        "hit5": 99,
+        "found8": 99,
+        "mrr": 0.9658,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 90,
+        "hit5": 95,
+        "found8": 95,
+        "mrr": 0.9217,
+        "n": 100
+      },
+      "p50_k": 9.19,
+      "avg_retrieve_ms": 4342.0,
+      "avg_rerank_ms": 5319.1,
+      "elapsed_sec": 84.9
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 34,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9583,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 33,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9444,
+        "n": 36
+      },
+      "p50_k": 11.62,
+      "avg_retrieve_ms": 2728.9,
+      "avg_rerank_ms": 7190,
+      "elapsed_sec": 34.4
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 88,
+        "hit5": 95,
+        "found8": 96,
+        "mrr": 0.91,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 79,
+        "hit5": 90,
+        "found8": 91,
+        "mrr": 0.8345,
+        "n": 100
+      },
+      "p50_k": 9.21,
+      "avg_retrieve_ms": 24740.5,
+      "avg_rerank_ms": 5312.7,
+      "elapsed_sec": 259.0
+    },
+    "_macro": {
+      "hit1_pct": 91.0,
+      "found8_pct": 96.4,
+      "mrr": 0.931,
+      "p50_k": 9.8,
+      "avg_rerank_ms": 5582.0
+    }
+  },
+  "hybrid-adaptive": {
+    "funes-memory": {
+      "full": {
+        "hit1": 184,
+        "hit5": 211,
+        "found8": 215,
+        "mrr": 0.8158,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 154,
+        "hit5": 203,
+        "found8": 205,
+        "mrr": 0.7263,
+        "n": 240
+      },
+      "p50_k": 11.91,
+      "avg_retrieve_ms": 5543.4,
+      "avg_rerank_ms": 7406.2,
+      "elapsed_sec": 277.5
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 99,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.992,
+        "n": 100
+      },
+      "p50_k": 8.37,
+      "avg_retrieve_ms": 4513.5,
+      "avg_rerank_ms": 5643.5,
+      "elapsed_sec": 89.1
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "p50_k": 8.59,
+      "avg_retrieve_ms": 1755.6,
+      "avg_rerank_ms": 6584.8,
+      "elapsed_sec": 74.3
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 96,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.9758,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 85,
+        "hit5": 96,
+        "found8": 96,
+        "mrr": 0.9033,
+        "n": 100
+      },
+      "p50_k": 9.77,
+      "avg_retrieve_ms": 4945.6,
+      "avg_rerank_ms": 5039.5,
+      "elapsed_sec": 91.9
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 33,
+        "hit5": 34,
+        "found8": 34,
+        "mrr": 0.9259,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 33,
+        "hit5": 34,
+        "found8": 34,
+        "mrr": 0.9222,
+        "n": 36
+      },
+      "p50_k": 11.78,
+      "avg_retrieve_ms": 2558.8,
+      "avg_rerank_ms": 5291.7,
+      "elapsed_sec": 29.0
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 93,
+        "hit5": 98,
+        "found8": 98,
+        "mrr": 0.9478,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 86,
+        "hit5": 94,
+        "found8": 95,
+        "mrr": 0.8925,
+        "n": 100
+      },
+      "p50_k": 9.32,
+      "avg_retrieve_ms": 30146.8,
+      "avg_rerank_ms": 5963.2,
+      "elapsed_sec": 310.4
+    },
+    "_macro": {
+      "hit1_pct": 92.9,
+      "found8_pct": 97.0,
+      "mrr": 0.944,
+      "p50_k": 10.0,
+      "avg_rerank_ms": 5988.0
+    }
+  },
+  "hybrid-ds41flash-full": {
+    "funes-memory": {
+      "full": {
+        "hit1": 195,
+        "hit5": 213,
+        "found8": 216,
+        "mrr": 0.847,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 172,
+        "hit5": 208,
+        "found8": 211,
+        "mrr": 0.7844,
+        "n": 240
+      },
+      "p50_k": 11.16,
+      "avg_retrieve_ms": 15153.5,
+      "avg_rerank_ms": 14950.0,
+      "elapsed_sec": 988.3
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 96,
+        "hit5": 98,
+        "found8": 98,
+        "mrr": 0.9653,
+        "n": 100
+      },
+      "p50_k": 8.57,
+      "avg_retrieve_ms": 13943.0,
+      "avg_rerank_ms": 8467.2,
+      "elapsed_sec": 244.3
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "p50_k": 8.73,
+      "avg_retrieve_ms": 16908.1,
+      "avg_rerank_ms": 9475.7,
+      "elapsed_sec": 388.0
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 97,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.9825,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 91,
+        "hit5": 99,
+        "found8": 100,
+        "mrr": 0.9459,
+        "n": 100
+      },
+      "p50_k": 8.04,
+      "avg_retrieve_ms": 4052.5,
+      "avg_rerank_ms": 15466.2,
+      "elapsed_sec": 242.4
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 34,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9583,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 34,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9583,
+        "n": 36
+      },
+      "p50_k": 10.49,
+      "avg_retrieve_ms": 2741.6,
+      "avg_rerank_ms": 14752.4,
+      "elapsed_sec": 92.7
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 94,
+        "hit5": 97,
+        "found8": 97,
+        "mrr": 0.9525,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 91,
+        "hit5": 95,
+        "found8": 95,
+        "mrr": 0.9258,
+        "n": 100
+      },
+      "p50_k": 8.97,
+      "avg_retrieve_ms": 48177.6,
+      "avg_rerank_ms": 13114.6,
+      "elapsed_sec": 598.8
+    },
+    "_macro": {
+      "hit1_pct": 94.4,
+      "found8_pct": 97.4,
+      "mrr": 0.957,
+      "p50_k": 9.3,
+      "avg_rerank_ms": 12704.0
+    }
+  },
+  "hybrid-gpt62sol-full": {
+    "funes-memory": {
+      "full": {
+        "hit1": 206,
+        "hit5": 218,
+        "found8": 219,
+        "mrr": 0.8812,
+        "n": 240
+      },
+      "hit_only": {
+        "hit1": 198,
+        "hit5": 216,
+        "found8": 217,
+        "mrr": 0.8604,
+        "n": 240
+      },
+      "p50_k": 12.75,
+      "avg_retrieve_ms": 16274.7,
+      "avg_rerank_ms": 5744.8,
+      "elapsed_sec": 596.9
+    },
+    "sharegpt-en": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "p50_k": 7.88,
+      "avg_retrieve_ms": 16644.1,
+      "avg_rerank_ms": 7395.9,
+      "elapsed_sec": 305.1
+    },
+    "sharegpt-zh": {
+      "full": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 100,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 1.0,
+        "n": 100
+      },
+      "p50_k": 8.54,
+      "avg_retrieve_ms": 14100.2,
+      "avg_rerank_ms": 6054.5,
+      "elapsed_sec": 281.3
+    },
+    "swe-chat-zh": {
+      "full": {
+        "hit1": 99,
+        "hit5": 100,
+        "found8": 100,
+        "mrr": 0.995,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 92,
+        "hit5": 97,
+        "found8": 97,
+        "mrr": 0.9433,
+        "n": 100
+      },
+      "p50_k": 8.97,
+      "avg_retrieve_ms": 11253.3,
+      "avg_rerank_ms": 3965.7,
+      "elapsed_sec": 174.1
+    },
+    "swe-chat-pt": {
+      "full": {
+        "hit1": 35,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9722,
+        "n": 36
+      },
+      "hit_only": {
+        "hit1": 35,
+        "hit5": 35,
+        "found8": 35,
+        "mrr": 0.9722,
+        "n": 36
+      },
+      "p50_k": 11.54,
+      "avg_retrieve_ms": 5946.4,
+      "avg_rerank_ms": 3159.5,
+      "elapsed_sec": 38.4
+    },
+    "thomasmustier-pi-sessions": {
+      "full": {
+        "hit1": 95,
+        "hit5": 98,
+        "found8": 98,
+        "mrr": 0.9625,
+        "n": 100
+      },
+      "hit_only": {
+        "hit1": 90,
+        "hit5": 95,
+        "found8": 95,
+        "mrr": 0.9183,
+        "n": 100
+      },
+      "p50_k": 9.67,
+      "avg_retrieve_ms": 66205.9,
+      "avg_rerank_ms": 2947.6,
+      "elapsed_sec": 608.1
+    },
+    "_macro": {
+      "hit1_pct": 96.2,
+      "found8_pct": 97.7,
+      "mrr": 0.968,
+      "p50_k": 9.9,
+      "avg_rerank_ms": 4878.0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "adaptive": false,
+  "avg_rerank_ms": 0,
+  "avg_retrieve_ms": 3632.7083333333335,
+  "avg_total_ms": 3632.7916666666665,
+  "deep_model": "gpt-6.2-sol",
+  "elapsed_sec": 109.706048388,
+  "embedder": "qwen3-emb@512d",
+  "escalated_count": 0,
+  "escalation_rate": 0,
+  "expander": "noop",
+  "frame_promo": true,
+  "max_candidates": 40,
+  "pool": 32,
+  "prose_boost": true,
+  "query_vec_dim": 64,
+  "questions": 240,
+  "reranker": "noop",
+  "vector_enabled": true
+}

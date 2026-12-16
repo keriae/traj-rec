@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+  <defs>
+    <!-- Unified Colorblind-Safe Palette (matches figures/generate_figures.py):
+         Accent (Ours): #C83E2B (tint #FDF2F0)
+         Primary (Full / Answer / Exact Vec): #2A6F72 (tint #EEF6F6)
+         Secondary (BM25 / Fast / Open): #3B6EA5 (tint #EEF4FA)
+         Tertiary (Frame / Ochre): #B8832D (tint #FBF6EC)
+         Neutrals: #1F2937 (ink), #5A6577 (baseline), #8D99AE (muted), #CBD5E0 (line), #F8FAFC (bg) -->
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#C83E2B"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A6F72"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#3B6EA5"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8D99AE"/>
+    </marker>
+
+    <linearGradient id="gauge-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C83E2B"/>
+      <stop offset="68%" stop-color="#B8832D"/>
+      <stop offset="100%" stop-color="#2A6F72"/>
+    </linearGradient>
+
+    <filter id="soft-shadow" x="-5%" y="-8%" width="110%" height="122%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#1E293B" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="356" fill="#FFFFFF"/>
+
+  <!-- =================================================================== -->
+  <!-- PANEL (a): Trajectory Echo Bias & Frame Stripping (q170)            -->
+  <!-- =================================================================== -->
+  <g id="panel-a">
+    <rect x="6" y="6" width="628" height="138" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="23" font-size="11.5" font-weight="700" fill="#1F2937">(a) Echo Bias &amp; Frame Stripping</text>
+    <text x="234" y="23" font-size="10.0" fill="#5A6577">· funes-memory q170</text>
+
+    <!-- Query Pill -->
+    <g id="query-pill" filter="url(#soft-shadow)">
+      <rect x="16" y="31" width="400" height="20" rx="10" fill="#EEF4FA" stroke="#3B6EA5" stroke-width="1"/>
+      <text x="26" y="44.5" font-size="9.8" font-weight="700" fill="#3B6EA5">Query q:</text>
+      <text x="77" y="44.5" font-size="9.5" font-style="italic" fill="#1F2937">"Why did funes index rebuild both search indexes every run?"</text>
+    </g>
+
+    <!-- Timeline Spine -->
+    <line x1="16" y1="100" x2="416" y2="100" stroke="#CBD5E0" stroke-width="1.5"/>
+
+    <!-- Turn p (Echoed User Prompt) -->
+    <g id="turn-p" filter="url(#soft-shadow)">
+      <rect x="18" y="81" width="102" height="38" rx="5" fill="#FFFFFF" stroke="#5A6577" stroke-width="1.3"/>
+      <rect x="18" y="81" width="5" height="38" rx="2.5" fill="#5A6577"/>
+      <text x="29" y="96" font-size="10.2" font-weight="700" fill="#1F2937">user p (seq 0)</text>
+      <text x="29" y="110" font-size="9.5" fill="#5A6577">prompt echo</text>
+    </g>
+
+    <!-- 59 Tool Turns Proportional Strip -->
+    <g id="tool-cluster">
+      <rect x="132" y="83" width="146" height="34" rx="4.5" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1" stroke-dasharray="3,2"/>
+      <g transform="translate(139,87)">
+        <rect x="0"   y="8"  width="4" height="17" rx="1" fill="#B8832D" opacity="0.80"/>
+        <rect x="7"   y="2"  width="5" height="23" rx="1" fill="#8D99AE" opacity="0.82"/>
+        <rect x="15"  y="10" width="4" height="15" rx="1" fill="#B8832D" opacity="0.75"/>
+        <rect x="22"  y="0"  width="5" height="25" rx="1" fill="#8D99AE" opacity="0.88"/>
+        <rect x="30"  y="9"  width="4" height="16" rx="1" fill="#B8832D" opacity="0.78"/>
+        <rect x="37"  y="3"  width="5" height="22" rx="1" fill="#8D99AE" opacity="0.82"/>
+        <rect x="45"  y="11" width="4" height="14" rx="1" fill="#B8832D" opacity="0.75"/>
+        <rect x="52"  y="1"  width="5" height="24" rx="1" fill="#8D99AE" opacity="0.88"/>
+        <rect x="60"  y="8"  width="4" height="17" rx="1" fill="#B8832D" opacity="0.78"/>
+        <rect x="67"  y="3"  width="5" height="22" rx="1" fill="#8D99AE" opacity="0.82"/>
+        <rect x="75"  y="10" width="4" height="15" rx="1" fill="#B8832D" opacity="0.75"/>
+        <rect x="82"  y="0"  width="5" height="25" rx="1" fill="#8D99AE" opacity="0.88"/>
+        <rect x="90"  y="9"  width="4" height="16" rx="1" fill="#B8832D" opacity="0.78"/>
+        <rect x="97"  y="2"  width="5" height="23" rx="1" fill="#8D99AE" opacity="0.82"/>
+        <rect x="105" y="10" width="4" height="15" rx="1" fill="#B8832D" opacity="0.75"/>
+        <rect x="112" y="1"  width="5" height="24" rx="1" fill="#8D99AE" opacity="0.88"/>
+        <rect x="120" y="8"  width="4" height="17" rx="1" fill="#B8832D" opacity="0.78"/>
+        <rect x="127" y="3"  width="5" height="22" rx="1" fill="#8D99AE" opacity="0.82"/>
+      </g>
+      <text x="218" y="133" text-anchor="middle" font-size="9.5" font-weight="600" fill="#5A6577">59 tool turns (83% L2+L3)</text>
+    </g>
+
+    <!-- Turn a (Gold Assistant Answer) -->
+    <g id="turn-a" filter="url(#soft-shadow)">
+      <rect x="290" y="81" width="126" height="38" rx="5" fill="#EEF6F6" stroke="#2A6F72" stroke-width="1.6"/>
+      <rect x="290" y="81" width="5" height="38" rx="2.5" fill="#2A6F72"/>
+      <text x="301" y="96" font-size="10.2" font-weight="700" fill="#2A6F72">asst a (seq 60) ★</text>
+      <text x="301" y="110" font-size="9.5" font-weight="600" fill="#1F2937">GOLD: replace=true</text>
+    </g>
+
+    <!-- Forward-Only Vote Arc -->
+    <path d="M 68 80 C 98 54, 310 54, 344 79" fill="none" stroke="#C83E2B" stroke-width="2" marker-end="url(#arr-accent)"/>
+    <rect x="108" y="54" width="194" height="18" rx="9" fill="#FDF2F0" stroke="#C83E2B" stroke-width="0.9"/>
+    <text x="115" y="66.5" font-size="8.8" font-weight="700" fill="#C83E2B">Prop. 2 Fwd-Only (α<tspan dy="1.8" font-size="6.5">fwd</tspan><tspan dy="-1.8">=.65, α</tspan><tspan dy="1.8" font-size="6.5">bwd</tspan><tspan dy="-1.8">=0)</tspan></text>
+
+    <!-- Tool Forward Arc -->
+    <path d="M 206 82 C 242 71, 294 71, 316 80" fill="none" stroke="#2A6F72" stroke-width="1.35" stroke-dasharray="3,2" marker-end="url(#arr-teal)"/>
+
+    <!-- Blocked Backward Echo Glyph -->
+    <path d="M 140 118 C 126 132, 92 132, 74 121" fill="none" stroke="#8D99AE" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr-muted)"/>
+    <circle cx="108" cy="127" r="5.5" fill="#FDF2F0" stroke="#C83E2B" stroke-width="1"/>
+    <path d="M 105.5 124.5 L 110.5 129.5 M 110.5 124.5 L 105.5 129.5" stroke="#C83E2B" stroke-width="1.2"/>
+    <text x="58" y="135" text-anchor="middle" font-size="9.2" fill="#5A6577">no back-vote</text>
+
+    <!-- Right-Side Rank Comparison Cards -->
+    <line x1="428" y1="24" x2="428" y2="136" stroke="#CBD5E0" stroke-width="1" stroke-dasharray="3,3"/>
+
+    <g id="outcome-funes" transform="translate(438,24)">
+      <text x="0" y="10" font-size="10.0" font-weight="700" fill="#5A6577">funes v1.14.0 (pre)</text>
+      <text x="186" y="10" text-anchor="end" font-size="10.0" font-weight="700" fill="#5A6577">RR=0.33</text>
+      <rect x="0" y="15" width="186" height="20" rx="4" fill="#FFFFFF" stroke="#8D99AE" stroke-width="1"/>
+      <rect x="0" y="15" width="24" height="20" rx="4" fill="#5A6577"/>
+      <text x="12" y="28.5" text-anchor="middle" font-size="9.4" font-weight="700" fill="#FFFFFF">#1</text>
+      <text x="29" y="28.5" font-size="9.4" fill="#1F2937">user p (a stripped)</text>
+      <rect x="0" y="39" width="186" height="20" rx="4" fill="#F8FAFC" stroke="#CBD5E0" stroke-width="0.9"/>
+      <rect x="0" y="39" width="24" height="20" rx="4" fill="#8D99AE"/>
+      <text x="12" y="52.5" text-anchor="middle" font-size="9.4" font-weight="700" fill="#FFFFFF">#3</text>
+      <text x="29" y="52.5" font-size="9.4" fill="#2A6F72">asst a (gold buried)</text>
+    </g>
+
+    <g id="outcome-ours" transform="translate(438,94)">
+      <text x="0" y="10" font-size="10.0" font-weight="700" fill="#C83E2B">traj-rec (Ours, pre)</text>
+      <text x="186" y="10" text-anchor="end" font-size="10.0" font-weight="700" fill="#C83E2B">RR=1.00</text>
+      <rect x="0" y="15" width="186" height="24" rx="5" fill="#FDF2F0" stroke="#C83E2B" stroke-width="1.5" filter="url(#soft-shadow)"/>
+      <rect x="0" y="15" width="26" height="24" rx="5" fill="#C83E2B"/>
+      <text x="13" y="30.5" text-anchor="middle" font-size="9.8" font-weight="700" fill="#FFFFFF">#1</text>
+      <text x="32" y="30.5" font-size="9.8" font-weight="700" fill="#1F2937">asst a ★ (hit@1)</text>
+    </g>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- PANEL (b): Five-Stage Pipeline & Calibrated Escalation              -->
+  <!-- =================================================================== -->
+  <g id="panel-b">
+    <rect x="6" y="152" width="628" height="198" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="169" font-size="11.5" font-weight="700" fill="#1F2937">(b) traj-rec Pipeline &amp; Calibrated Escalation</text>
+
+    <!-- STAGE 1: Query -->
+    <g id="stage-1" transform="translate(16,178)">
+      <rect x="0" y="0" width="84" height="80" rx="6" fill="#F8FAFC" stroke="#CBD5E0" stroke-width="1.1"/>
+      <text x="42" y="14" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1F2937">1. Query</text>
+      <circle cx="16" cy="43" r="10" fill="#3B6EA5"/>
+      <text x="16" y="46.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">q₀</text>
+      <path d="M 26 43 C 34 43, 35 30, 42 30" fill="none" stroke="#3B6EA5" stroke-width="1.4"/>
+      <path d="M 26 43 C 34 43, 35 55, 42 55" fill="none" stroke="#C83E2B" stroke-width="1.2" stroke-dasharray="2.5,2"/>
+      <rect x="43" y="21" width="35" height="17" rx="3" fill="#EEF4FA" stroke="#3B6EA5" stroke-width="0.9"/>
+      <text x="60.5" y="33" text-anchor="middle" font-size="9.2" font-weight="700" fill="#3B6EA5">1q</text>
+      <rect x="43" y="44" width="35" height="19" rx="3" fill="#FDF2F0" stroke="#C83E2B" stroke-width="0.9" stroke-dasharray="2,1.5"/>
+      <text x="60.5" y="57" text-anchor="middle" font-size="9.2" font-weight="700" fill="#C83E2B">4q</text>
+      <text x="42" y="75" text-anchor="middle" font-size="8.8" fill="#5A6577">w₀=1.5 · 1.0</text>
+    </g>
+
+    <line x1="100" y1="218" x2="112" y2="218" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+
+    <!-- STAGE 2: Hybrid + Prose -->
+    <g id="stage-2" transform="translate(115,178)">
+      <rect x="0" y="0" width="136" height="80" rx="6" fill="#EEF6F6" stroke="#2A6F72" stroke-width="1.3" filter="url(#soft-shadow)"/>
+      <text x="68" y="14" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2A6F72">2. Hybrid + Prose</text>
+
+      <rect x="7" y="20" width="122" height="17" rx="3.5" fill="#FFFFFF" stroke="#3B6EA5" stroke-width="0.9"/>
+      <rect x="7" y="20" width="5" height="17" rx="2" fill="#3B6EA5"/>
+      <text x="16" y="32" font-size="9.0" font-weight="600" fill="#1F2937">BM25</text>
+      <text x="125" y="32" text-anchor="end" font-size="8.8" fill="#3B6EA5">127–675 ms</text>
+
+      <rect x="7" y="40" width="122" height="17" rx="3.5" fill="#FFFFFF" stroke="#2A6F72" stroke-width="0.9"/>
+      <rect x="7" y="40" width="5" height="17" rx="2" fill="#2A6F72"/>
+      <text x="16" y="52" font-size="9.0" font-weight="600" fill="#1F2937">Exact Vec</text>
+      <text x="125" y="52" text-anchor="end" font-size="8.8" font-weight="700" fill="#2A6F72">4–26 ms</text>
+
+      <rect x="7" y="60" width="122" height="16" rx="3.5" fill="#FDF2F0" stroke="#C83E2B" stroke-width="0.9"/>
+      <rect x="7" y="60" width="5" height="16" rx="2" fill="#C83E2B"/>
+      <text x="16" y="71.5" font-size="9.0" font-weight="700" fill="#C83E2B">Prose-Boost</text>
+      <text x="125" y="71.5" text-anchor="end" font-size="8.8" font-weight="700" fill="#C83E2B">0.9 wⱼ</text>
+    </g>
+
+    <line x1="251" y1="218" x2="263" y2="218" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+
+    <!-- STAGE 3: Frame RRF -->
+    <g id="stage-3" transform="translate(266,178)">
+      <rect x="0" y="0" width="102" height="80" rx="6" fill="#FBF6EC" stroke="#B8832D" stroke-width="1.2"/>
+      <text x="51" y="14" text-anchor="middle" font-size="10.2" font-weight="700" fill="#8C621B">3. Frame RRF</text>
+      <g transform="translate(8,22)">
+        <rect x="0" y="2"  width="34" height="9" rx="2" fill="#8D99AE"/>
+        <text x="37" y="10" font-size="8.4" fill="#5A6577">p (α<tspan dy="1.5" font-size="6.4">bwd</tspan><tspan dy="-1.5">≥0)</tspan></text>
+        <rect x="0" y="16" width="40" height="9" rx="2" fill="#2A6F72"/>
+        <rect x="40" y="16" width="18" height="9" rx="2" fill="#C83E2B"/>
+        <text x="61" y="24" font-size="8.8" font-weight="700" fill="#C83E2B">a +</text>
+        <rect x="0" y="30" width="32" height="9" rx="2" fill="#2A6F72" opacity="0.65"/>
+        <rect x="32" y="30" width="14" height="9" rx="2" fill="#C83E2B" opacity="0.72"/>
+        <text x="50" y="38" font-size="8.8" fill="#2A6F72">n +</text>
+      </g>
+      <text x="51" y="74" text-anchor="middle" font-size="9.0" font-weight="600" fill="#5A6577">Top-M (40/50)</text>
+    </g>
+
+    <line x1="368" y1="218" x2="380" y2="218" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+
+    <!-- STAGE 4: Answer Listwise + Calibrated Confidence Gauge (tau_c=82 accurately at 82%!) -->
+    <g id="stage-4" transform="translate(383,178)">
+      <rect x="0" y="0" width="150" height="80" rx="6" fill="#FDF2F0" stroke="#C83E2B" stroke-width="1.5" filter="url(#soft-shadow)"/>
+      <text x="75" y="14" text-anchor="middle" font-size="10.2" font-weight="700" fill="#C83E2B">4. Answer Listwise</text>
+
+      <!-- Compact 3x3 Attention Icon -->
+      <g transform="translate(8,24)">
+        <rect x="0"  y="0"  width="10" height="10" rx="1.5" fill="#EEF6F6"/>
+        <rect x="12" y="0"  width="10" height="10" rx="1.5" fill="#2A6F72" opacity="0.50"/>
+        <rect x="24" y="0"  width="10" height="10" rx="1.5" fill="#C83E2B" opacity="0.88"/>
+        <rect x="0"  y="12" width="10" height="10" rx="1.5" fill="#3B6EA5" opacity="0.38"/>
+        <rect x="12" y="12" width="10" height="10" rx="1.5" fill="#EEF6F6"/>
+        <rect x="24" y="12" width="10" height="10" rx="1.5" fill="#C83E2B" opacity="0.72"/>
+        <rect x="0"  y="24" width="10" height="10" rx="1.5" fill="#2A6F72" opacity="0.78"/>
+        <rect x="12" y="24" width="10" height="10" rx="1.5" fill="#2A6F72" opacity="0.62"/>
+        <rect x="24" y="24" width="10" height="10" rx="1.5" fill="#C83E2B"/>
+        <text x="17" y="48" text-anchor="middle" font-size="8.6" font-weight="600" fill="#5A6577">+[ctx]</text>
+      </g>
+
+      <!-- Calibrated Confidence Distribution & Meter: bar x=0..90, tau_c=0.82 at x=73.8 -->
+      <g transform="translate(50,21)">
+        <text x="16" y="9" font-size="9.0" font-weight="700" fill="#1F2937">c<tspan dy="1.8" font-size="6.6">grade</tspan><tspan dy="-1.8"> ∈ [0, 1]</tspan></text>
+        <!-- Empirical right-skewed density peaking at 0.88-0.95 (83% above 0.82, 17% <= 0.82!) -->
+        <path d="M 0 33 C 18 32.5, 42 32, 60 30.5 C 68 29.5, 72 26, 73.8 25 C 77 20, 81 11, 84 11 C 87 11, 89 23, 90 33 Z" fill="#2A6F72" opacity="0.24"/>
+        <path d="M 0 33 C 18 32.5, 42 32, 60 30.5 C 68 29.5, 72 26, 73.8 25 L 73.8 33 Z" fill="#C83E2B" opacity="0.45"/>
+        <path d="M 0 33 C 18 32.5, 42 32, 60 30.5 C 68 29.5, 72 26, 73.8 25 C 77 20, 81 11, 84 11 C 87 11, 89 23, 90 33" fill="none" stroke="#1F2937" stroke-width="1"/>
+        <rect x="0" y="34" width="90" height="8" rx="4" fill="url(#gauge-grad)"/>
+        <!-- Accurate 82% marker: 0.82 * 90 = 73.8 -->
+        <line x1="73.8" y1="15" x2="73.8" y2="45" stroke="#1F2937" stroke-width="1.6"/>
+        <text x="27" y="55" font-size="9.0" font-weight="700" fill="#C83E2B">τ<tspan dy="1.8" font-size="6.8">c</tspan><tspan dy="-1.8"> = 0.82</tspan></text>
+      </g>
+    </g>
+
+    <line x1="533" y1="218" x2="545" y2="218" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+
+    <!-- STAGE 5: Top-8 -->
+    <g id="stage-5" transform="translate(548,178)">
+      <rect x="0" y="0" width="76" height="80" rx="6" fill="#EEF6F6" stroke="#2A6F72" stroke-width="1.3"/>
+      <text x="38" y="14" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2A6F72">5. Top-8</text>
+      <rect x="6" y="21" width="64" height="15" rx="3" fill="#2A6F72"/>
+      <text x="38" y="31.5" text-anchor="middle" font-size="8.8" font-weight="700" fill="#FFFFFF">#1 Gold ★</text>
+      <rect x="6" y="40" width="64" height="13" rx="3" fill="#FFFFFF" stroke="#2A6F72" stroke-width="0.8"/>
+      <text x="38" y="49.5" text-anchor="middle" font-size="8.6" fill="#2A6F72">#2..#8 pre</text>
+      <text x="38" y="72" text-anchor="middle" font-size="8.6" font-weight="600" fill="#2A6F72">CLI·MCP·API</text>
+    </g>
+
+    <!-- BOTTOM-LEFT: SQLite FTS5 + Tier-Selective MRL Storage -->
+    <g id="storage-block" transform="translate(115,274)">
+      <rect x="0" y="0" width="253" height="54" rx="6" fill="#EEF4FA" stroke="#3B6EA5" stroke-width="1.2"/>
+      <!-- 3D SQLite Cylinder -->
+      <g transform="translate(8,8)">
+        <path d="M 0 6 L 0 26 A 16 5 0 0 0 32 26 L 32 6 Z" fill="#3B6EA5" opacity="0.85"/>
+        <ellipse cx="16" cy="6" rx="16" ry="5" fill="#6894C4" stroke="#3B6EA5" stroke-width="0.9"/>
+        <text x="16" y="41" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1F2937">FTS5</text>
+      </g>
+      <text x="46" y="21" font-size="9.2" font-weight="700" fill="#1F2937">815k Chunks</text>
+      <text x="46" y="34" font-size="8.8" fill="#5A6577">L1+L2+L3</text>
+      <text x="46" y="46" font-size="8.6" font-weight="600" fill="#3B6EA5">WAL·0-CGO</text>
+
+      <line x1="114" y1="8" x2="114" y2="46" stroke="#CBD5E0" stroke-width="1"/>
+
+      <!-- Nested MRL Slab -->
+      <g transform="translate(122,7)">
+        <text x="0" y="9" font-size="9.0" font-weight="700" fill="#2A6F72">L1 MRL (−79% emb)</text>
+        <rect x="0" y="15" width="122" height="14" rx="2" fill="#F1F5F9" stroke="#CBD5E0" stroke-width="0.8" stroke-dasharray="2,2"/>
+        <rect x="0" y="15" width="72" height="14" rx="2" fill="#2A6F72" opacity="0.50"/>
+        <rect x="0" y="15" width="34" height="14" rx="2" fill="#2A6F72"/>
+        <text x="17" y="25" text-anchor="middle" font-size="8.4" font-weight="700" fill="#FFFFFF">128d</text>
+        <text x="53" y="25" text-anchor="middle" font-size="8.4" font-weight="600" fill="#1F2937">512d</text>
+        <text x="97" y="25" text-anchor="middle" font-size="8.2" fill="#5A6577">4096d</text>
+        <text x="0" y="41" font-size="8.5" font-weight="600" fill="#2A6F72">512d (8×) · 128d (32×)</text>
+      </g>
+    </g>
+
+    <!-- Storage Up-Arrow -->
+    <line x1="183" y1="274" x2="183" y2="260" stroke="#3B6EA5" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+    <!-- BOTTOM-RIGHT: True Online Algorithm 2 Escalation Split (83.0% Fast / 17.0% Deep at tau_c=0.82) -->
+    <g id="escalation-block" transform="translate(383,274)">
+      <rect x="0" y="0" width="241" height="54" rx="6" fill="#FDF2F0" stroke="#C83E2B" stroke-width="1.3"/>
+      <text x="10" y="15" font-size="9.4" font-weight="700" fill="#C83E2B">Online Escalation (τ<tspan dy="1.5" font-size="6.8">c</tspan><tspan dy="-1.5">=0.82)</tspan></text>
+      <text x="232" y="15" text-anchor="end" font-size="9.0" font-weight="700" fill="#2A6F72">0.924 MRR</text>
+
+      <!-- Proportional 83.0% Fast vs 17.0% Deep Traffic Bar (total width 221: 183 + 38) -->
+      <rect x="10" y="21" width="181" height="15" rx="3.5" fill="#2A6F72" opacity="0.90"/>
+      <text x="54" y="31.5" font-size="8.8" font-weight="700" fill="#FFFFFF">83.0% Fast (c &gt; τ<tspan dy="1.5" font-size="6.6">c</tspan><tspan dy="-1.5">)</tspan></text>
+      <rect x="193" y="21" width="38" height="15" rx="3.5" fill="#C83E2B"/>
+      <text x="212" y="31.5" text-anchor="middle" font-size="8.6" font-weight="700" fill="#FFFFFF">17%</text>
+
+      <text x="10" y="48" font-size="8.8" fill="#5A6577">Deep: 4q + Frontier (M=50)</text>
+      <text x="200" y="48" font-size="8.8" font-weight="700" fill="#C83E2B">c ≤ τ<tspan dy="1.5" font-size="6.6">c</tspan></text>
+    </g>
+
+    <!-- Down-Arrow from Stage 4 Gauge into Escalation Split -->
+    <line x1="458" y1="258" x2="458" y2="272" stroke="#C83E2B" stroke-width="1.6" stroke-dasharray="3.5,2" marker-end="url(#arr-accent)"/>
+
+    <!-- Feedback Route back to Stage 1 (zero crossings!) -->
+    <path d="M 594 328 L 594 342 L 58 342 L 58 260" fill="none" stroke="#C83E2B" stroke-width="1.6" stroke-dasharray="4,2.5" marker-end="url(#arr-accent)"/>
+    <rect x="234" y="334" width="176" height="15" rx="7.5" fill="#FFFFFF" stroke="#C83E2B" stroke-width="0.8"/>
+    <text x="322" y="344.5" text-anchor="middle" font-size="9.0" font-weight="700" fill="#C83E2B">escalate uncertain 17.0%</text>
+  </g>
+</svg>

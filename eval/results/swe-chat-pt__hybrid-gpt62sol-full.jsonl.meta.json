@@ -1,0 +1,15 @@
+{
+  "avg_rerank_ms": 3159.5,
+  "avg_retrieve_ms": 5946.388888888889,
+  "avg_total_ms": 11958.527777777777,
+  "elapsed_sec": 38.448130935,
+  "embedder": "qwen3-emb@512d",
+  "expander": "llm-expand(gpt-6.2-sol,low)",
+  "frame_promo": true,
+  "max_candidates": 50,
+  "pool": 32,
+  "prose_boost": true,
+  "questions": 36,
+  "reranker": "listwise-llm(gpt-6.2-sol,low)",
+  "vector_enabled": true
+}
